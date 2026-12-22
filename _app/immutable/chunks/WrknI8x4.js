@@ -1,0 +1,1 @@
+import{mt as e}from"./BfTGDG0H.js";e(),typeof window<`u`&&((globalThis.__svelte??={}).v??=new Set).add(`5`);

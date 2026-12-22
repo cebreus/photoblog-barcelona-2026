@@ -1,1 +1,0 @@
-import{r as e}from"./WrP0333C.js";var t=((t={},n={})=>(n.locale??e())===`en`?`Cancel`:`Zrušit`);export{t};

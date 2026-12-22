@@ -1,1 +1,0 @@
-import{r as e}from"./WrP0333C.js";var t=((t={},n={})=>(n.locale??e(),`Agenda`));export{t};

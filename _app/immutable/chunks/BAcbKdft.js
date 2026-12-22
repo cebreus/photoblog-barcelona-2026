@@ -1,0 +1,1 @@
+import{r as e}from"./v7FThv_y.js";var t=((t={},n={})=>(n.locale??e())===`en`?`Cancel`:`Zrušit`);export{t};

@@ -1,0 +1,1 @@
+import{$ as e,Ct as t,xt as n}from"./BfTGDG0H.js";var r=t(null),i={ask(t){return e(r)?.resolve(!1),new Promise(e=>{n(r,{...t,resolve:e},!0)})},get pending(){return e(r)},settle(t){e(r)?.resolve(t),n(r,null)}};export{i as t};

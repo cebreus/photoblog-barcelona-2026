@@ -1,1 +1,0 @@
-var e=new URL(`../workers/maplibre-gl-worker-Bc8cVOns.js`,import.meta.url).href;export{e as default};

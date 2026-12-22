@@ -1,0 +1,1 @@
+import{o as e,t}from"./v7FThv_y.js";import{n,t as r}from"./C3gRFWR9.js";var i=r,a={route:o,resolveRoute:(t,n)=>e(o(t),{locale:n}),get locale(){return r()},set locale(e){n(e)}};function o(e){return t(e)}export{i as n,a as t};

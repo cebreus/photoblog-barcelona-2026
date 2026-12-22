@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "applicationVersion": "0.4.4",
-  "coreVersion": "2.1.1",
-  "coreCommitSha": "5c3e639bb379baa35d098afbb6dd7d4f37360f1e",
+  "applicationVersion": "0.4.5",
+  "coreVersion": "2.4.2",
+  "coreCommitSha": "b459e6c7d78677db7fc90ad9080f0cf95cbdfd39",
   "coreDirty": false,
-  "coreFingerprint": "eaec7a222bb1f9f52d3d0c184e0eff7897aa3ad041cc5d99cb062a3d80ce9730",
-  "galleryCommitSha": "c621dbba1332b577d3342f48d6d48b1d54825dec",
+  "coreFingerprint": "322522be03979e87dd8f207a4797b50b1a872d6b2394cd5f45ab0acaf39cff5f",
+  "galleryCommitSha": "1fcfce1303a1293083892a601d630847364d614d",
   "galleryDirty": false,
-  "galleryFingerprint": "d4561be54515b767c2cdfa5ad06b5e31f1f5fab807bb20b0d2c5dfaa2fb66c07",
-  "galleryStateFingerprint": "e5eb0d61124fc47a5ac2b3e4f71d0182c26f93cf6f83d787e011059121f1261c",
-  "builtAt": "2026-11-05T16:38:58.724Z"
+  "galleryFingerprint": "b3a89ecba271b53745f4beb638f268147d9a7516a68e79b6242f2b093f6d9450",
+  "galleryStateFingerprint": "349ba92404202e11e7c2b7c2c6d76a320f6498909f3df8b5aa364572fe9e8c6a",
+  "builtAt": "2026-12-22T08:26:17.932Z"
 }
